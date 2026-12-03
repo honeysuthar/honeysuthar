@@ -24,7 +24,9 @@
   </a>
 </p>
 
-<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
 
 <!-- ═══════════════════════════ ABOUT ME ═══════════════════════════ -->
 <h2 align="center">🌸 About Me</h2>
@@ -34,13 +36,7 @@
   <tr>
     <td width="65%" valign="middle">
 
-- 💼 &nbsp;I'm a **Full Stack Developer** (frontend focus: React & Next.js) based in **Kalol, Gujarat**
-- 🔭 &nbsp;Currently working on **my portfolio and polishing bookify**
-- 🌱 &nbsp;Learning **backend development with Node.js, Express and MongoDB**
-- 👯 &nbsp;Open to collaborate on **open-source React and Next.js projects and UI-focused products**
-- 🎓 &nbsp;Studying **B.Tech. Information Technology** at **Gandhinagar University**
-- 💬 &nbsp;Ask me about **React, Next.js, Tailwind CSS and building pixel-accurate UIs**
-- ⚡ &nbsp;Fun fact: **I can spot a 1px misalignment from across the room, and I fix it**
+<img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/about-card.svg" alt="About Honey Suthar" width="100%" />
 
     </td>
     <td width="35%" align="center" valign="middle">
@@ -50,7 +46,9 @@
 </table>
 </div>
 
-<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
 
 <!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
 <h2 align="center">🛠️ Tech Stack</h2>
@@ -59,13 +57,19 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&perline=8" alt="Frontend" />
   </a>
-  <br /><br />
+  <p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p><p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python,git,github,vscode,figma,vercel&perline=10" alt="Tools" />
   </a>
 </p>
 
-<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
 
 <!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
 <h2 align="center">📊 GitHub Stats</h2>
@@ -74,7 +78,9 @@
   <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/activity-graph.svg" alt="Contribution activity graph" width="100%" />
 </p>
 
-<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
 
 <!-- ═══════════════════════════ DISCO TILES ═══════════════════════════ -->
 <h2 align="center">🪩 Disco Tiles</h2>
@@ -83,7 +89,9 @@
   <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/disco-tiles.svg" alt="Disco tiles animation" width="100%" />
 </p>
 
-<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/divider.svg" width="100%" alt="" />
+</p>
 
 <!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
 <h2 align="center">💌 Connect With Me</h2>
