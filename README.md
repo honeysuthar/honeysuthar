@@ -1,9 +1,9 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=I code pretty and unique designs that leave you in awe&descAlignY=58&descSize=18&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
-    <img alt="Honey Suthar banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" />
+    <img alt="Honey Suthar banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
   </picture>
 </div>
 
@@ -13,7 +13,7 @@
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <p align="center">
   <a href="https://github.com/honeysuthar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full Stack Developer;UI Design;React Dev;AI Assisted Coding" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Frontend+Developer;React+and+Next.js+Specialist;Building+pixel-accurate+web+interfaces" alt="Typing SVG" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@
   <tr>
     <td width="65%" valign="middle">
 
-- 💼 &nbsp;I'm a **[YOUR_ROLE]** based in **[YOUR_LOCATION]**
+- 💼 &nbsp;I'm a **Full Stack Developer** (frontend focus: React & Next.js) based in **[YOUR_LOCATION]**
 - 🔭 &nbsp;Currently working on **[CURRENT_PROJECT]**
 - 🌱 &nbsp;Learning **[CURRENTLY_LEARNING]**
 - 👯 &nbsp;Open to collaborate on **[COLLAB_INTERESTS]**
@@ -138,14 +138,18 @@
 <h2 align="center">💌 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]">
+  <a href="https://linkedin.com/in/honey-suthar">
     <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://github.com/honeysuthar">
+    <img src="https://img.shields.io/badge/GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/the.honey.glow">
+    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <!--
   <a href="https://x.com/[YOUR_X_HANDLE]">
     <img src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://instagram.com/[YOUR_INSTAGRAM]">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://tiktok.com/@[YOUR_TIKTOK]">
     <img src="https://img.shields.io/badge/TikTok-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
@@ -153,6 +157,7 @@
   <a href="https://youtube.com/@[YOUR_YOUTUBE]">
     <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
+  -->
   <a href="mailto:[YOUR_EMAIL]">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
