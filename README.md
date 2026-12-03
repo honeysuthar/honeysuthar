@@ -81,11 +81,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=0d1117&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=ffffff&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" />
-    <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=0d1117&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/activity-graph.svg" alt="Contribution activity graph" width="100%" />
 </p>
 
 <br />
