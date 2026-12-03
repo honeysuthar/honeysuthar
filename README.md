@@ -117,7 +117,7 @@
     <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   -->
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:honeysuthar0805@gmail.com">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
