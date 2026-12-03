@@ -13,7 +13,7 @@
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <p align="center">
   <a href="https://github.com/honeysuthar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=[YOUR_ROLE];[TYPING_LINE_2];[TYPING_LINE_3];[TYPING_LINE_4]" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full Stack Developer;UI Design;React Dev;AI Assisted Coding" alt="Typing SVG" />
   </a>
 </p>
 
