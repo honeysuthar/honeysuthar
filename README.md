@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=I code pretty and unique designs that leave you in awe&descAlignY=58&descSize=18&animation=fadeIn" />
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
     <img alt="Honey Suthar banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" />
   </picture>
