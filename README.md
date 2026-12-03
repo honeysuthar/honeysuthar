@@ -81,19 +81,26 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=00000000&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=0d1117&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=ffffff&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" />
+    <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=honeysuthar&bg_color=0d1117&color=EF93C4&title_color=FF69B4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+  </picture>
 </p>
 
 <br />
 
-<!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
-<h2 align="center">🐍 Contribution Snake</h2>
+<!-- ═══════════════════════════ CONTRIBUTION TILES ═══════════════════════════ -->
+<h2 align="center">🪩 Contribution Disco</h2>
 
 <!--
-  Setup: create .github/workflows/snake.yml in your honeysuthar/honeysuthar repo
+  Setup: create .github/workflows/contribution-fx.yml in your honeysuthar/honeysuthar repo
   with the content below, then run it once from the Actions tab.
+  Try other themes (ripple | fireworks | gravity | life | sort) and palettes
+  (github | ocean | sunset | purple | halloween) in the playground:
+  https://sur1ive.github.io/contribution-fx/
 
-  name: Generate Snake
+  name: Generate Contribution FX
 
   on:
     schedule:
@@ -109,12 +116,11 @@
     generate:
       runs-on: ubuntu-latest
       steps:
-        - uses: Platane/snk@v3
+        - uses: Sur1ive/contribution-fx@v1
           with:
-            github_user_name: ${{ github.repository_owner }}
             outputs: |
-              dist/github-snake.svg?color_snake=#FF69B4&color_dots=#FCE4EC,#F8BBD0,#EF93C4,#F06292,#FF69B4
-              dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161b22,#5c2a44,#8e3d66,#EF93C4,#FF69B4
+              dist/contribution-fx.svg?theme=ripple&palette=purple
+              dist/contribution-fx-dark.svg?theme=ripple&palette=purple&mode=dark
 
         - uses: crazy-max/ghaction-github-pages@v4
           with:
@@ -126,9 +132,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx.svg" />
+    <img alt="Animated contribution tiles" src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx.svg" width="100%" />
   </picture>
 </p>
 
