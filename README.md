@@ -1,9 +1,9 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" />
-    <img alt="Honey Suthar banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=React%20and%20Next.js%20%7C%20Pixel-accurate%2C%20production-ready%20web%20interfaces&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/bsptwaic/image/upload/v1796328257/Neon_Pixel_Cyberpunk_Developer_Banner_dnbplq.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/bsptwaic/image/upload/v1796328256/Neon_Pixel_Cyberpunk_Developer_Banner_light_lk0n2i.png" />
+    <img alt="Honey Suthar banner" src="https://res.cloudinary.com/bsptwaic/image/upload/v1796328257/Neon_Pixel_Cyberpunk_Developer_Banner_dnbplq.png" width="100%" />
   </picture>
 </div>
 
@@ -13,7 +13,7 @@
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <p align="center">
   <a href="https://github.com/honeysuthar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Frontend+Developer;React+and+Next.js+Specialist;Building+pixel-accurate+web+interfaces" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Frontend+Developer;React+and+Next.js+UI+Craftsman;Building+pixel-accurate+web+interfaces" alt="Typing SVG" />
   </a>
 </p>
 
