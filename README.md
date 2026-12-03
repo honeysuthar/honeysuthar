@@ -13,20 +13,14 @@
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <p align="center">
   <a href="https://github.com/honeysuthar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Frontend+Developer;React+and+Next.js+UI+Craftsman;Building+pixel-accurate+web+interfaces" alt="Typing SVG" />
+    <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/typing.svg" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- ═══════════════════════════ BADGES ═══════════════════════════ -->
 <p align="center">
-  <a href="https://github.com/honeysuthar?tab=followers">
-    <img src="https://img.shields.io/github/followers/honeysuthar?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=FF69B4&labelColor=EF93C4" alt="Followers" />
-  </a>
-  <a href="https://github.com/honeysuthar?tab=repositories">
-    <img src="https://img.shields.io/github/stars/honeysuthar?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&logoColor=white&color=FF69B4&labelColor=EF93C4" alt="Stars" />
-  </a>
   <a href="https://github.com/honeysuthar">
-    <img src="https://komarev.com/ghpvc/?username=honeysuthar&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
+    <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/profile-badges.svg" alt="GitHub stats" />
   </a>
 </p>
 
@@ -75,10 +69,6 @@
 
 <!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
 <h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=honeysuthar&hide_border=true&background=00000000&ring=EF93C4&fire=FF69B4&currStreakNum=FF69B4&currStreakLabel=FF69B4&sideNums=EF93C4&sideLabels=F8BBD0&dates=F8BBD0&stroke=F8BBD0" alt="GitHub Streak" width="80%" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/activity-graph.svg" alt="Contribution activity graph" width="100%" />
@@ -130,5 +120,5 @@
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:F8BBD0,50:EF93C4,100:FF69B4" width="100%" alt="footer" />
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/footer.svg" width="100%" alt="footer" />
 </div>
