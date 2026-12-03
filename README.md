@@ -90,52 +90,11 @@
 
 <br />
 
-<!-- ═══════════════════════════ CONTRIBUTION TILES ═══════════════════════════ -->
-<h2 align="center">🪩 Contribution Disco</h2>
-
-<!--
-  Setup: create .github/workflows/contribution-fx.yml in your honeysuthar/honeysuthar repo
-  with the content below, then run it once from the Actions tab.
-  Try other themes (ripple | fireworks | gravity | life | sort) and palettes
-  (github | ocean | sunset | purple | halloween) in the playground:
-  https://sur1ive.github.io/contribution-fx/
-
-  name: Generate Contribution FX
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-    push:
-      branches: [main]
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Sur1ive/contribution-fx@v1
-          with:
-            outputs: |
-              dist/contribution-fx.svg?theme=ripple&palette=purple
-              dist/contribution-fx-dark.svg?theme=ripple&palette=purple&mode=dark
-
-        - uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
+<!-- ═══════════════════════════ DISCO TILES ═══════════════════════════ -->
+<h2 align="center">🪩 Disco Tiles</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx.svg" />
-    <img alt="Animated contribution tiles" src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/contribution-fx.svg" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/disco-tiles.svg" alt="Disco tiles animation" width="100%" />
 </p>
 
 <br />
