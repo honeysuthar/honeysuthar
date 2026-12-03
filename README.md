@@ -33,16 +33,14 @@
 
 <div align="center">
 <table>
-  <tr>
-    <td width="65%" valign="middle">
-
+<tr>
+<td valign="middle">
 <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/about-card.svg" alt="About Honey Suthar" width="480" />
-
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://res.cloudinary.com/bsptwaic/image/upload/v1796331434/76a69621-c386-4e19-9989-ff965c99832c_egnakg.png" alt="Honey Suthar" width="260" />
-    </td>
-  </tr>
+</td>
+<td align="center" valign="middle">
+<img src="https://res.cloudinary.com/bsptwaic/image/upload/v1796331434/76a69621-c386-4e19-9989-ff965c99832c_egnakg.png" alt="Honey Suthar" width="260" />
+</td>
+</tr>
 </table>
 </div>
 
