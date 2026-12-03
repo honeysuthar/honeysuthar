@@ -1,0 +1,95 @@
+name: Disco Tiles
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate disco tiles from contributions
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, random, urllib.request
+
+          PAL = ["#FCE4EC", "#F8BBD0", "#EF93C4", "#F06292", "#FF69B4", "#E91E8C"]
+          DURATION = {1: 2.4, 2: 2.0, 3: 1.6, 4: 1.2}
+
+
+          def fetch_weeks(login, token):
+              query = ("query($login:String!){user(login:$login){contributionsCollection{"
+                       "contributionCalendar{weeks{contributionDays{contributionCount weekday}}}}}}")
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps({"query": query, "variables": {"login": login}}).encode(),
+                  headers={"Authorization": "bearer " + token, "Content-Type": "application/json"},
+              )
+              data = json.load(urllib.request.urlopen(req))
+              if "errors" in data:
+                  raise SystemExit(data["errors"])
+              return data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+
+
+          def level(n, mx):
+              if n <= 0:
+                  return 0
+              q = n / mx
+              return 1 if q <= 0.25 else 2 if q <= 0.5 else 3 if q <= 0.75 else 4
+
+
+          def build(weeks):
+              counts = [d["contributionCount"] for w in weeks for d in w["contributionDays"]]
+              mx = max(counts + [1])
+              css = ""
+              for i in range(6):
+                  seq = [PAL[(i + k) % 6] for k in range(6)]
+                  stops = [0, 16, 33, 50, 66, 83]
+                  kf = "".join(f"{s}%{{fill:{c}}}" for s, c in zip(stops, seq)) + f"100%{{fill:{seq[0]}}}"
+                  css += f"@keyframes d{i}{{{kf}}}.a{i}{{animation:d{i} 2.4s steps(1) infinite}}"
+              css += ("@keyframes z{0%{fill:#FCE4EC}50%{fill:#F8BBD0}100%{fill:#FCE4EC}}"
+                      ".z{fill:#FCE4EC;animation:z 4s ease-in-out infinite}"
+                      "rect{rx:2.5px;ry:2.5px}.glow{animation:p 1.2s ease-in-out infinite alternate}"
+                      "@keyframes p{from{opacity:.85}to{opacity:1}}")
+              rnd = random.Random(7)
+              rects = []
+              for c, w in enumerate(weeks):
+                  for d in w["contributionDays"]:
+                      x, y = 10 + c * 15, 10 + d["weekday"] * 15
+                      lv = level(d["contributionCount"], mx)
+                      if lv == 0:
+                          rects.append(f'<rect x="{x}" y="{y}" width="12" height="12" class="z" '
+                                       f'style="animation-delay:-{rnd.uniform(0, 4):.2f}s"/>')
+                      else:
+                          dur = DURATION[lv]
+                          rects.append(f'<rect x="{x}" y="{y}" width="12" height="12" class="a{rnd.randint(0, 5)}" '
+                                       f'style="animation-duration:{dur}s;animation-delay:-{rnd.uniform(0, dur):.2f}s"/>')
+              w_px = len(weeks) * 15 + 17
+              return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_px}" height="122" viewBox="0 0 {w_px} 122" '
+                      f'role="img" aria-label="Disco tiles"><style>{css}</style>'
+                      '<defs><filter id="f" x="-20%" y="-20%" width="140%" height="140%">'
+                      '<feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/>'
+                      '<feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
+                      f'<g class="glow" filter="url(#f)">{"".join(rects)}</g></svg>')
+
+
+          if __name__ == "__main__":
+              weeks = fetch_weeks(os.environ["GH_USER"], os.environ["GH_TOKEN"])
+              open("disco-tiles.svg", "w").write(build(weeks))
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add disco-tiles.svg
+          git diff --cached --quiet || (git commit -m "Update disco tiles" && git push)
