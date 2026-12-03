@@ -1,14 +1,14 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=[YOUR_NAME]&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=[YOUR_NAME]&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
-    <img alt="[YOUR_NAME] banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=[YOUR_NAME]&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=[YOUR_TAGLINE]&descAlignY=58&descSize=18&animation=fadeIn" />
+    <img alt="Honey Suthar banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=Honey%20Suthar&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" />
   </picture>
 </div>
 
 <!-- ═══════════════════════════ TITLE ═══════════════════════════ -->
-<h1 align="center">Hey there, I'm [YOUR_NAME] <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="wave" /></h1>
+<h1 align="center">Hey there, I'm Honey Suthar <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="wave" /></h1>
 
 <!-- ═══════════════════════════ TYPING SVG ═══════════════════════════ -->
 <p align="center">
@@ -50,7 +50,7 @@
 
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="[YOUR_NAME]" width="100%" />
+      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="Honey Suthar" width="100%" />
     </td>
   </tr>
 </table>
@@ -86,50 +86,12 @@
 
 <br />
 
-<!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<!--
-  Setup: create .github/workflows/snake.yml in your honeysuthar/honeysuthar repo
-  with the content below, then run it once from the Actions tab.
-
-  name: Generate Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-    push:
-      branches: [main]
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Platane/snk@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-snake.svg?color_snake=#FF69B4&color_dots=#FCE4EC,#F8BBD0,#EF93C4,#F06292,#FF69B4
-              dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161b22,#5c2a44,#8e3d66,#EF93C4,#FF69B4
-
-        - uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
+<!-- ═══════════════════════════ DISCO TILES ═══════════════════════════ -->
+<!-- Upload disco-tiles.svg to an assets/ folder in this repo — no GitHub Action needed. -->
+<h2 align="center">🪩 Disco Tiles</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/output/github-snake.svg" width="100%" />
-  </picture>
+  <img src="./assets/disco-tiles.svg" alt="Animated pink disco tiles" width="100%" />
 </p>
 
 <br />
