@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate disco tiles from contributions
+      - name: Generate disco tiles from contributions and streak
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
@@ -28,7 +28,7 @@ jobs:
 
           def fetch_weeks(login, token):
               query = ("query($login:String!){user(login:$login){contributionsCollection{"
-                       "contributionCalendar{weeks{contributionDays{contributionCount weekday}}}}}}")
+                       "contributionCalendar{weeks{contributionDays{contributionCount weekday date}}}}}}")
               req = urllib.request.Request(
                   "https://api.github.com/graphql",
                   data=json.dumps({"query": query, "variables": {"login": login}}).encode(),
@@ -45,6 +45,23 @@ jobs:
                   return 0
               q = n / mx
               return 1 if q <= 0.25 else 2 if q <= 0.5 else 3 if q <= 0.75 else 4
+
+
+          def streaks(weeks):
+              days = sorted((d["date"], d["contributionCount"]) for w in weeks for d in w["contributionDays"])
+              longest = run = 0
+              for _, n in days:
+                  run = run + 1 if n > 0 else 0
+                  longest = max(longest, run)
+              counts = [n for _, n in days]
+              if counts and counts[-1] == 0:
+                  counts = counts[:-1]  # today may not have a commit yet; don't break the streak
+              current = 0
+              for n in reversed(counts):
+                  if n <= 0:
+                      break
+                  current += 1
+              return current, longest, sum(n for _, n in days)
 
 
           def build(weeks):
@@ -74,22 +91,27 @@ jobs:
                           rects.append(f'<rect x="{x}" y="{y}" width="12" height="12" class="a{rnd.randint(0, 5)}" '
                                        f'style="animation-duration:{dur}s;animation-delay:-{rnd.uniform(0, dur):.2f}s"/>')
               w_px = len(weeks) * 15 + 17
-              return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_px}" height="122" viewBox="0 0 {w_px} 122" '
+              cur, lng, tot = streaks(weeks)
+              label = f"Current streak: {cur} days  |  Longest streak: {lng} days  |  {tot} contributions in the last year"
+              return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_px}" height="150" viewBox="0 0 {w_px} 150" '
                       f'role="img" aria-label="Disco tiles"><style>{css}</style>'
                       '<defs><filter id="f" x="-20%" y="-20%" width="140%" height="140%">'
                       '<feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/>'
                       '<feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
-                      f'<g class="glow" filter="url(#f)">{"".join(rects)}</g></svg>')
+                      f'<g class="glow" filter="url(#f)">{"".join(rects)}</g>'
+                      f'<text x="{w_px // 2}" y="140" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" '
+                      f'font-size="14" font-weight="600" fill="#EF93C4">{label}</text></svg>')
 
 
           if __name__ == "__main__":
               weeks = fetch_weeks(os.environ["GH_USER"], os.environ["GH_TOKEN"])
               open("disco-tiles.svg", "w").write(build(weeks))
           PY
+          ls -la disco-tiles.svg
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add disco-tiles.svg
-          git diff --cached --quiet || (git commit -m "Update disco tiles" && git push)
+          git diff --cached --quiet && echo "No changes to commit" || (git commit -m "Update disco tiles" && git push)
