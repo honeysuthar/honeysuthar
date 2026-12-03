@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate disco tiles, streak and activity graph
+      - name: Generate all profile images
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
@@ -38,6 +38,21 @@ jobs:
               if "errors" in data:
                   raise SystemExit(data["errors"])
               return data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+
+
+          def fetch_stats(login, token):
+              query = ("query($login:String!){user(login:$login){followers{totalCount}"
+                       "repositories(ownerAffiliations:OWNER,first:100,isFork:false){totalCount nodes{stargazerCount}}}}")
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps({"query": query, "variables": {"login": login}}).encode(),
+                  headers={"Authorization": "bearer " + token, "Content-Type": "application/json"},
+              )
+              data = json.load(urllib.request.urlopen(req))
+              if "errors" in data:
+                  raise SystemExit(data["errors"])
+              u = data["data"]["user"]
+              return u["followers"]["totalCount"], sum(n["stargazerCount"] for n in u["repositories"]["nodes"]), u["repositories"]["totalCount"]
 
 
           def level(n, mx):
@@ -133,16 +148,76 @@ jobs:
               return "".join(out)
 
 
+          def badges(followers, stars, repos):
+              items = [("FOLLOWERS", followers), ("STARS", stars), ("REPOS", repos)]
+              x, parts = 0, []
+              for label, val in items:
+                  lw, vw = len(label) * 9 + 22, len(str(val)) * 9 + 22
+                  parts.append(f'<g transform="translate({x},0)"><rect width="{lw}" height="28" rx="3" fill="#EF93C4"/>'
+                               f'<rect x="{lw}" width="{vw}" height="28" rx="3" fill="#FF69B4"/>'
+                               f'<rect x="{lw - 4}" width="8" height="28" fill="#EF93C4"/>'
+                               f'<rect x="{lw}" width="4" height="28" fill="#FF69B4"/>'
+                               f'<text x="{lw / 2}" y="18" text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#fff">{label}</text>'
+                               f'<text x="{lw + vw / 2}" y="18" text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#fff">{val}</text></g>')
+                  x += lw + vw + 10
+              w = x - 10
+              return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="28" viewBox="0 0 {w} 28" role="img" '
+                      f'aria-label="GitHub stats">{"".join(parts)}</svg>')
+
+
+          def typing(lines):
+              W, H, D, cw, n = 620, 50, 16, 13, len(lines)
+              seg = 1 / n
+              out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Typing animation">']
+              for k, t in enumerate(lines):
+                  tw = len(t) * cw
+                  x0 = (W - tw) / 2
+                  s0, e0 = k * seg, (k + 1) * seg
+                  ty = min(s0 + 0.125 * seg * 2, e0)
+                  if k == 0:
+                      vis_v, vis_t = "1;0", "0;%g" % e0
+                  elif k == n - 1:
+                      vis_v, vis_t = "0;1", "0;%g" % s0
+                  else:
+                      vis_v, vis_t = "0;1;0", "0;%g;%g" % (s0, e0)
+                  if k == 0:
+                      w_v, w_t = f"0;{tw};{tw}", f"0;{ty:g};1"
+                  else:
+                      w_v, w_t = f"0;0;{tw};{tw}", f"0;{s0:g};{ty:g};1"
+                  out.append(
+                      f'<clipPath id="c{k}"><rect x="{x0:g}" y="0" width="{tw if k == 0 else 0}" height="{H}">'
+                      f'<animate attributeName="width" values="{w_v}" keyTimes="{w_t}" dur="{D}s" repeatCount="indefinite"/></rect></clipPath>'
+                      f'<g opacity="{1 if k == 0 else 0}"><animate attributeName="opacity" values="{vis_v}" keyTimes="{vis_t}" '
+                      f'calcMode="discrete" dur="{D}s" repeatCount="indefinite"/>'
+                      f'<text x="{x0:g}" y="32" clip-path="url(#c{k})" textLength="{tw}" lengthAdjust="spacing" '
+                      f'font-family="Fira Code,Consolas,Menlo,monospace" font-size="22" font-weight="600" fill="#FF69B4">{t}</text></g>')
+              out.append("</svg>")
+              return "".join(out)
+
+
+          def footer():
+              return ('<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="140" viewBox="0 0 1440 140" preserveAspectRatio="none" role="img" aria-label="footer">'
+                      '<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#F8BBD0"/><stop offset=".5" stop-color="#EF93C4"/><stop offset="1" stop-color="#FF69B4"/></linearGradient></defs>'
+                      '<path fill="url(#a)" fill-opacity=".45" d="M0 40 C240 110 480 0 720 50 C960 100 1200 20 1440 70 V140 H0Z"/>'
+                      '<path fill="url(#a)" d="M0 80 C260 20 520 130 780 80 C1040 30 1240 110 1440 60 V140 H0Z"/></svg>')
+
+
           if __name__ == "__main__":
-              weeks = fetch_weeks(os.environ["GH_USER"], os.environ["GH_TOKEN"])
+              user, token = os.environ["GH_USER"], os.environ["GH_TOKEN"]
+              weeks = fetch_weeks(user, token)
               open("disco-tiles.svg", "w").write(build(weeks))
               open("activity-graph.svg", "w").write(graph(weeks))
+              open("profile-badges.svg", "w").write(badges(*fetch_stats(user, token)))
+              open("typing.svg", "w").write(typing([
+                  "Full Stack Developer", "Frontend Developer",
+                  "React and Next.js UI Craftsman", "Building pixel-accurate web interfaces"]))
+              open("footer.svg", "w").write(footer())
           PY
-          ls -la disco-tiles.svg activity-graph.svg
+          ls -la disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add disco-tiles.svg activity-graph.svg
-          git diff --cached --quiet && echo "No changes to commit" || (git commit -m "Update disco tiles and activity graph" && git push)
+          git add disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg
+          git diff --cached --quiet && echo "No changes to commit" || (git commit -m "Update profile images" && git push)
