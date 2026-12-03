@@ -202,6 +202,59 @@ jobs:
                       '<path fill="url(#a)" d="M0 80 C260 20 520 130 780 80 C1040 30 1240 110 1440 60 V140 H0Z"/></svg>')
 
 
+          def about():
+              K, S, P, V = "#FF69B4", "#F8BBD0", "#EF93C4", "#F06292"
+              esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;")
+              rows = [
+                  [("const ", V), ("honey ", K), ("= {", P)],
+                  [("  role: ", K), ('"Full Stack Developer"', S), (",", P)],
+                  [("  focus: ", K), ('"React & Next.js"', S), (",", P)],
+                  [("  location: ", K), ('"Kalol, Gujarat"', S), (",", P)],
+                  [("  building: ", K), ('"my portfolio + bookify"', S), (",", P)],
+                  [("  learning: ", K), ('"Node.js, Express, MongoDB"', S), (",", P)],
+                  [("  studying: ", K), ('"B.Tech. IT @ Gandhinagar University"', S), (",", P)],
+                  [("  openTo: ", K), ('"OSS React/Next.js + UI products"', S), (",", P)],
+                  [("  askMeAbout: ", K), ('["React", "Next.js", "Tailwind", "UI"]', S), (",", P)],
+                  [("  funFact: ", K), ('"I spot 1px misalignments from across the room"', S), (",", P)],
+                  [("};", P)],
+              ]
+              W, top, lh = 560, 46, 21
+              H = top + len(rows) * lh + 34
+              css = ("@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}"
+                     "@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}"
+                     ".l{opacity:0;animation:in .45s ease-out forwards}.cur{animation:blink 1s steps(1) infinite}")
+              out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="About Honey Suthar">',
+                     f'<style>{css}</style>',
+                     '<defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8BBD0"/>'
+                     '<stop offset=".5" stop-color="#FF69B4"/><stop offset="1" stop-color="#E91E8C"/></linearGradient>'
+                     '<filter id="gl" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3" result="b"/>'
+                     '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
+                     f'<rect x="3" y="3" width="{W - 6}" height="{H - 6}" rx="14" fill="#15101c" stroke="url(#bd)" stroke-width="2" filter="url(#gl)"/>',
+                     f'<path d="M3 17 a14 14 0 0 1 14 -14 H{W - 17} a14 14 0 0 1 14 14 V36 H3Z" fill="#241a2e"/>',
+                     '<circle cx="24" cy="20" r="5.5" fill="#FF69B4"/><circle cx="43" cy="20" r="5.5" fill="#EF93C4"/><circle cx="62" cy="20" r="5.5" fill="#F8BBD0"/>',
+                     f'<text x="{W / 2}" y="24" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#EF93C4">about-honey.js</text>']
+              for n, row in enumerate(rows):
+                  y = top + 20 + n * lh
+                  spans = "".join(f'<tspan fill="{c}">{esc(t)}</tspan>' for t, c in row)
+                  out.append(f'<text class="l" style="animation-delay:{0.3 + n * 0.3:.1f}s" x="22" y="{y}" xml:space="preserve" '
+                             f'font-family="Fira Code,Consolas,Menlo,monospace" font-size="13" font-weight="600">{spans}</text>')
+              y = top + 20 + len(rows) * lh
+              out.append(f'<text x="22" y="{y}" font-family="Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#FF69B4">&gt; <tspan class="cur">_</tspan></text>')
+              out.append("</svg>")
+              return "".join(out)
+
+
+          def divider():
+              return ('<svg xmlns="http://www.w3.org/2000/svg" width="797" height="24" viewBox="0 0 797 24" role="img" aria-label="divider">'
+                      '<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#FF69B4" stop-opacity="0"/>'
+                      '<stop offset=".5" stop-color="#FF69B4"/><stop offset="1" stop-color="#FF69B4" stop-opacity="0"/></linearGradient></defs>'
+                      '<rect x="20" y="11" width="757" height="2" rx="1" fill="url(#d)"/>'
+                      '<g fill="#F8BBD0"><rect x="350" y="9" width="6" height="6" transform="rotate(45 353 12)"/>'
+                      '<rect x="441" y="9" width="6" height="6" transform="rotate(45 444 12)"/></g>'
+                      '<rect x="391" y="6" width="12" height="12" rx="2" transform="rotate(45 397 12)" fill="#FF69B4">'
+                      '<animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></rect></svg>')
+
+
           if __name__ == "__main__":
               user, token = os.environ["GH_USER"], os.environ["GH_TOKEN"]
               weeks = fetch_weeks(user, token)
@@ -212,12 +265,14 @@ jobs:
                   "Full Stack Developer", "Frontend Developer",
                   "React and Next.js UI Craftsman", "Building pixel-accurate web interfaces"]))
               open("footer.svg", "w").write(footer())
+              open("about-card.svg", "w").write(about())
+              open("divider.svg", "w").write(divider())
           PY
-          ls -la disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg
+          ls -la disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg about-card.svg divider.svg
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg
+          git add disco-tiles.svg activity-graph.svg profile-badges.svg typing.svg footer.svg about-card.svg divider.svg
           git diff --cached --quiet && echo "No changes to commit" || (git commit -m "Update profile images" && git push)
