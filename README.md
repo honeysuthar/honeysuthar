@@ -35,11 +35,11 @@
     <td width="65%" valign="middle">
 
 - 💼 &nbsp;I'm a **Full Stack Developer** (frontend focus: React & Next.js) based in **[YOUR_LOCATION]**
-- 🔭 &nbsp;Currently working on **[CURRENT_PROJECT]**
-- 🌱 &nbsp;Learning **[CURRENTLY_LEARNING]**
-- 👯 &nbsp;Open to collaborate on **[COLLAB_INTERESTS]**
+- 🔭 &nbsp;Currently working on **my portfolio and polishing this profile**
+- 🌱 &nbsp;Learning **backend development with Node.js, Express and MongoDB**
+- 👯 &nbsp;Open to collaborate on **open-source React and Next.js projects and UI-focused products**
 - 🎓 &nbsp;Studying **[YOUR_DEGREE]** at **[YOUR_UNIVERSITY]**
-- 💬 &nbsp;Ask me about **[TOPICS]**
+- 💬 &nbsp;Ask me about **React, Next.js, Tailwind CSS and building pixel-accurate UIs**
 - ⚡ &nbsp;Fun fact: **[FUN_FACT]**
 
     </td>
