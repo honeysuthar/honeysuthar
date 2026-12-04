@@ -1,135 +1,110 @@
 <div align="center">
 
-# ✦ HONEY.exe ✦
+<img src="assets/banner.svg" width="100%" alt="HONEY.exe — Honey Suthar, Frontend Developer" />
 
-### HONEY SUTHAR · FRONTEND DEVELOPER
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&duration=3000&pause=900&color=E8B8FF&center=true&vCenter=true&width=500&lines=Frontend+Developer;Building+digital+experiences;Turning+ideas+into+interfaces" alt="Typing introduction" />
+<img src="assets/typing-intro.svg" width="100%" alt="Frontend Developer · crafting creative interfaces · building interactive experiences" />
 
 <br/>
 
-*Welcome to my little corner of the internet.*
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-DBA6F5?style=for-the-badge&logo=vercel&logoColor=17121F)](https://portfolio-20-iota-eight.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-C8B6FF?style=for-the-badge&logo=linkedin&logoColor=17121F)](https://linkedin.com/in/honey-suthar)
-[![GitHub](https://img.shields.io/badge/GITHUB-Explore-E9D5FF?style=for-the-badge&logo=github&logoColor=17121F)](https://github.com/honeysuthar)
+<a href="https://portfolio-20-iota-eight.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-FF4FA3?style=for-the-badge&logo=vercel&logoColor=12062A" alt="Portfolio" /></a>
+<a href="https://github.com/honeysuthar"><img src="https://img.shields.io/badge/GITHUB-EXPLORE-C9B6FF?style=for-the-badge&logo=github&logoColor=12062A" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/honey-suthar"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A8E6FF?style=for-the-badge&logo=linkedin&logoColor=12062A" alt="LinkedIn" /></a>
 
 </div>
 
----
+<br/>
 
-## ✧ ABOUT ME
-
-Hey! I'm **Honey Suthar**, a developer who loves turning ideas into interactive, thoughtful digital experiences.
-
-- 💻 Interested in frontend development and modern web technologies.
-- 🎨 Love experimenting with UI design, layouts and visual details.
-- ✨ Enjoy building projects that combine creativity with functionality.
-- 🚀 Always learning, building and exploring something new.
-
----
-
-## ✧ TECH STACK
-
-<div align="center">
-
-### FRONTEND
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&theme=dark" />
-
-### BACKEND & DATABASE
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python&theme=dark" />
-
-### TOOLS & DESIGN
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" />
-
-</div>
-
----
-
-## ✧ SELECTED PROJECTS
+<img src="assets/h-about.svg" width="100%" alt="01 · About me" />
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 📚 BOOKIFY
-
-A book discovery and reading experience.
-
-[**↗ Explore Bookify**](https://bookify-swart-gamma.vercel.app/)
-
+<td width="200" align="center" valign="middle">
+<img src="assets/about-ball.svg" width="180" alt="Spinning disco ball" />
 </td>
-<td width="50%" valign="top">
+<td valign="middle">
 
-### 💿 PERSONAL PORTFOLIO
+Hey, I'm **Honey**, a frontend developer who likes interfaces that feel a little alive.
 
-My personal space on the web, showcasing my work and developer journey.
-
-[**↗ Visit Portfolio**](https://portfolio-20-iota-eight.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 MOVIE APP
-
-A movie application built as part of my framework training.
-
-[**↗ Explore Movie App**](https://honey-framework-training-movie-app.netlify.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### ✨ MORE EXPERIMENTS
-
-More projects, experiments and things I'm building.
-
-[**↗ Browse all repositories**](https://github.com/honeysuthar?tab=repositories)
+I'm into **frontend development**, **UI design** and the small details that make a page feel considered: layout, motion, colour, rhythm. I enjoy building **interactive digital experiences** where the creative side and the functional side get equal attention, and I'm always picking up something new along the way.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## ✧ GITHUB CORNER
+<img src="assets/h-stack.svg" width="100%" alt="02 · Tech stack" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=honeysuthar&show_icons=true&hide_border=true&bg_color=17121F&title_color=E8B8FF&icon_color=DBA6F5&text_color=E9DDF5&ring_color=DBA6F5" height="165" />
+<img src="assets/label-frontend.svg" width="100%" alt="Frontend" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=honeysuthar&layout=compact&hide_border=true&bg_color=17121F&title_color=E8B8FF&text_color=E9DDF5" height="165" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass" />
 
-<img src="https://streak-stats.demolab.com?user=honeysuthar&hide_border=true&background=17121F&ring=DBA6F5&fire=E8B8FF&currStreakLabel=E8B8FF&sideLabels=E9DDF5&dates=BBAACB&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
+<img src="assets/label-backend.svg" width="100%" alt="Backend and database" />
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python&theme=dark" alt="Node.js, Express, MongoDB, Firebase, Python" />
+
+<img src="assets/label-tools.svg" width="100%" alt="Tools and design" />
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Figma, Vercel" />
 
 </div>
 
----
+<br/>
 
-## ✧ THE DISCO FLOOR
+<img src="assets/h-projects.svg" width="100%" alt="03 · Featured projects" />
+
+<div align="center">
+
+<a href="https://bookify-swart-gamma.vercel.app/"><img src="assets/card-bookify.svg" width="100%" alt="Bookify — a reading tracker. Open live." /></a>
+
+<a href="https://portfolio-20-iota-eight.vercel.app/"><img src="assets/card-portfolio.svg" width="100%" alt="Personal Portfolio. Open live." /></a>
+
+<a href="https://honey-framework-training-movie-app.netlify.app/"><img src="assets/card-movie.svg" width="100%" alt="Movie App, built during framework training. Open live." /></a>
+
+<sub>More experiments live in <a href="https://github.com/honeysuthar?tab=repositories">my repositories ↗</a></sub>
+
+</div>
+
+<br/>
+
+<img src="assets/h-stats.svg" width="100%" alt="04 · GitHub stats" />
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=honeysuthar&show_icons=true&bg_color=0B0612&border_color=6C5A9E&title_color=FF4FA3&icon_color=A8E6FF&text_color=E8E8F0&ring_color=C9B6FF" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=honeysuthar&layout=compact&bg_color=0B0612&border_color=6C5A9E&title_color=FF4FA3&text_color=E8E8F0" alt="Top languages" />
+
+<img width="62%" src="https://streak-stats.demolab.com?user=honeysuthar&background=0B0612&stroke=6C5A9E&ring=FF4FA3&fire=A8E6FF&currStreakNum=E8E8F0&sideNums=E8E8F0&currStreakLabel=FF4FA3&sideLabels=C9B6FF&dates=9A8FC9" alt="Contribution streak" />
+
+</div>
+
+<br/>
+
+<img src="assets/h-floor.svg" width="100%" alt="05 · The disco floor" />
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/honeysuthar/honeysuthar/main/disco-tiles.svg" width="100%" alt="Animated Disco Tiles" />
 
+<sub>✦ every tile is a day from my contribution calendar · refreshed daily by GitHub Actions ✦</sub>
+
 </div>
-
----
-
-## ✧ LET'S CONNECT
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-DBA6F5?style=flat-square&logo=linkedin&logoColor=17121F)](https://linkedin.com/in/honey-suthar)
-[![Instagram](https://img.shields.io/badge/Instagram-E8B8FF?style=flat-square&logo=instagram&logoColor=17121F)](https://instagram.com/the.honey.glow)
-[![GitHub](https://img.shields.io/badge/GitHub-E9D5FF?style=flat-square&logo=github&logoColor=17121F)](https://github.com/honeysuthar)
-[![Email](https://img.shields.io/badge/Email-C8B6FF?style=flat-square&logo=gmail&logoColor=17121F)](mailto:honeysuthar0805@gmail.com)
 
 <br/>
 
-### ✦ THANKS FOR STOPPING BY ✦
+<img src="assets/h-connect.svg" width="100%" alt="06 · Connect" />
 
-*Stay curious. Keep creating. Stay a little different.*
+<div align="center">
+
+<a href="https://github.com/honeysuthar"><img src="https://img.shields.io/badge/GitHub-C9B6FF?style=for-the-badge&logo=github&logoColor=12062A" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/honey-suthar"><img src="https://img.shields.io/badge/LinkedIn-A8E6FF?style=for-the-badge&logo=linkedin&logoColor=12062A" alt="LinkedIn" /></a>
+<a href="https://instagram.com/the.honey.glow"><img src="https://img.shields.io/badge/Instagram-FF4FA3?style=for-the-badge&logo=instagram&logoColor=12062A" alt="Instagram" /></a>
+<a href="mailto:honeysuthar0805@gmail.com"><img src="https://img.shields.io/badge/Email-E8E8F0?style=for-the-badge&logo=gmail&logoColor=12062A" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Stay curious, keep creating, stay a little different." />
 
 </div>
