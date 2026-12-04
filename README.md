@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="HONEY.exe — Honey Suthar, Frontend Developer" />
+<img src="banner.svg" width="100%" alt="HONEY.exe — Honey Suthar, Frontend Developer" />
 
-<img src="assets/typing-intro.svg" width="100%" alt="Frontend Developer · crafting creative interfaces · building interactive experiences" />
+<img src="typing-intro.svg" width="100%" alt="Frontend Developer · crafting creative interfaces · building interactive experiences" />
 
 <br/>
 
@@ -14,12 +14,12 @@
 
 <br/>
 
-<img src="assets/h-about.svg" width="100%" alt="01 · About me" />
+<img src="h-about.svg" width="100%" alt="01 · About me" />
 
 <table>
 <tr>
 <td width="200" align="center" valign="middle">
-<img src="assets/about-ball.svg" width="180" alt="Spinning disco ball" />
+<img src="about-ball.svg" width="180" alt="Spinning disco ball" />
 </td>
 <td valign="middle">
 
@@ -33,19 +33,19 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/>
 
-<img src="assets/h-stack.svg" width="100%" alt="02 · Tech stack" />
+<img src="h-stack.svg" width="100%" alt="02 · Tech stack" />
 
 <div align="center">
 
-<img src="assets/label-frontend.svg" width="100%" alt="Frontend" />
+<img src="label-frontend.svg" width="100%" alt="Frontend" />
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass" />
 
-<img src="assets/label-backend.svg" width="100%" alt="Backend and database" />
+<img src="label-backend.svg" width="100%" alt="Backend and database" />
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,python&theme=dark" alt="Node.js, Express, MongoDB, Firebase, Python" />
 
-<img src="assets/label-tools.svg" width="100%" alt="Tools and design" />
+<img src="label-tools.svg" width="100%" alt="Tools and design" />
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Figma, Vercel" />
 
@@ -53,15 +53,15 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/>
 
-<img src="assets/h-projects.svg" width="100%" alt="03 · Featured projects" />
+<img src="h-projects.svg" width="100%" alt="03 · Featured projects" />
 
 <div align="center">
 
-<a href="https://bookify-swart-gamma.vercel.app/"><img src="assets/card-bookify.svg" width="100%" alt="Bookify — a reading tracker. Open live." /></a>
+<a href="https://bookify-swart-gamma.vercel.app/"><img src="card-bookify.svg" width="100%" alt="Bookify — a reading tracker. Open live." /></a>
 
-<a href="https://portfolio-20-iota-eight.vercel.app/"><img src="assets/card-portfolio.svg" width="100%" alt="Personal Portfolio. Open live." /></a>
+<a href="https://portfolio-20-iota-eight.vercel.app/"><img src="card-portfolio.svg" width="100%" alt="Personal Portfolio. Open live." /></a>
 
-<a href="https://honey-framework-training-movie-app.netlify.app/"><img src="assets/card-movie.svg" width="100%" alt="Movie App, built during framework training. Open live." /></a>
+<a href="https://honey-framework-training-movie-app.netlify.app/"><img src="card-movie.svg" width="100%" alt="Movie App, built during framework training. Open live." /></a>
 
 <sub>More experiments live in <a href="https://github.com/honeysuthar?tab=repositories">my repositories ↗</a></sub>
 
@@ -69,7 +69,7 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/>
 
-<img src="assets/h-stats.svg" width="100%" alt="04 · GitHub stats" />
+<img src="h-stats.svg" width="100%" alt="04 · GitHub stats" />
 
 <div align="center">
 
@@ -82,7 +82,7 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/>
 
-<img src="assets/h-floor.svg" width="100%" alt="05 · The disco floor" />
+<img src="h-floor.svg" width="100%" alt="05 · The disco floor" />
 
 <div align="center">
 
@@ -94,7 +94,7 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/>
 
-<img src="assets/h-connect.svg" width="100%" alt="06 · Connect" />
+<img src="h-connect.svg" width="100%" alt="06 · Connect" />
 
 <div align="center">
 
@@ -105,6 +105,6 @@ I'm into **frontend development**, **UI design** and the small details that make
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Stay curious, keep creating, stay a little different." />
+<img src="disco-footer.svg" width="100%" alt="Thanks for stopping by. Stay curious, keep creating, stay a little different." />
 
 </div>
