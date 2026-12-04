@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td width="200" align="center" valign="middle">
-<img src="about-ball.svg" width="180" alt="Spinning disco ball" />
+<img src="about-ball.svg" width="180" alt="Spinning mirror disco ball" />
 </td>
 <td valign="middle">
 
