@@ -1,4 +1,4 @@
-<img src="assets/hero.webp" width="100%" alt="PINK.exe. Hi, I’m Honey. I like interfaces that answer back. Honey Suthar, frontend developer.">
+<img src="assets/hero.webp" width="100%" alt="PINK.exe. Hi, I’m Honey. I design and build creative websites you didn’t know you needed. Honey Suthar, frontend developer.">
 
 <p align="center">I build interfaces with motion, depth and a little mischief.<br><br>
 <a href="https://portfolio-20-iota-eight.vercel.app">Portfolio ↗</a> &nbsp;·&nbsp; <a href="mailto:honeysuthar0805@gmail.com">Email ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/honey-suthar/">LinkedIn ↗</a></p>
