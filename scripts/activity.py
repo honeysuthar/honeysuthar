@@ -35,7 +35,7 @@ o=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430">',
 '<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4fae" stop-opacity=".45"/><stop offset="1" stop-color="#ff4fae" stop-opacity="0"/></linearGradient></defs>',
 '<rect width="1200" height="430" fill="#030102"/>']
 # frame: continues the side lines from the toolkit and closes the page
-o.append(f'<path d="M7 0V396Q7 423 34 423H1166Q1193 423 1193 396V0" fill="none" stroke="{C}" stroke-width="3"/>')
+o.append(f'<path d="M7 0V430M1193 0V430" fill="none" stroke="{C}" stroke-width="3"/>')
 for a in range(5):   # flower mark
     o.append(f'<circle cx="54" cy="31" r="8.5" fill="#f57ab5" transform="rotate({a*72} 54 42)"/>')
 o.append('<circle cx="54" cy="42" r="5" fill="#030102"/>')
