@@ -1,8 +1,4 @@
-<img src="assets/hero.webp" width="100%" alt="PINK.exe. Hi, I’m Honey. I design and build creative websites you didn’t know you needed. Honey Suthar, frontend developer.">
-
-<br>
-
-<img src="assets/how-i-build.webp" width="100%" alt="How I build. I start with how something should feel, then work out the code that gets it there. Sometimes that’s a tidy React component. Sometimes it’s a field of sunflowers made of points, or a webcam that reads hand signs. I learn by building the odd idea until it moves properly.">
+<img src="assets/hero-how.webp" width="100%" alt="PINK.exe. Hi, I’m Honey. I design and build creative websites you didn’t know you needed. How I build: I start with how something should feel, then work out the code that gets it there. I learn by building the odd idea until it moves properly.">
 
 <p align="center">
 <a href="https://portfolio-20-iota-eight.vercel.app"><img src="assets/btn-portfolio.webp" width="136" alt="Portfolio"></a> &nbsp; <a href="mailto:honeysuthar0805@gmail.com"><img src="assets/btn-email.webp" width="106" alt="Email"></a> &nbsp; <a href="https://www.linkedin.com/in/honey-suthar/"><img src="assets/btn-linkedin.webp" width="126" alt="LinkedIn"></a>
