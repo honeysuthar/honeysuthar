@@ -6,58 +6,9 @@
 
 <br>
 
-## ✿ Selected work
+<p align="center"><img src="assets/work-head.webp" width="99.9%" align="top" alt="Selected work: a glimpse into what I’ve built, designed and dreamed up"><a href="https://github.com/honeysuthar/Portfolio-2.0"><img src="assets/work-portfolio.webp" width="53.7%" align="top" alt="Portfolio 2.0: my portfolio, with 3D particles and animated sections. React, Three.js, GSAP, Framer Motion. Source"></a><a href="https://github.com/honeysuthar/bookify"><img src="assets/work-bookify.webp" width="46.2%" align="top" alt="Bookify: a reading app with discovery, a dashboard and achievements. Next.js, TypeScript, Prisma, Tailwind CSS. Source"></a><a href="https://github.com/honeysuthar/Sunflowers"><img src="assets/work-sunflowers.webp" width="53.7%" align="top" alt="Sunflowers: click into the dark and a point-cloud field appears. WebGL, JavaScript. Source"></a><a href="https://github.com/honeysuthar/Sikka"><img src="assets/work-sikka.webp" width="46.2%" align="top" alt="Sikka: financial literacy through daily games, budgets and a community. Next.js, Tailwind CSS, Zustand. Source"></a><a href="https://github.com/honeysuthar/jjk_fx_app"><img src="assets/work-seals.webp" width="53.7%" align="top" alt="Hand Seal FX: make an anime hand seal at your webcam and lightning or fire answers. Python, OpenCV, MediaPipe. Source"></a><img src="assets/work-art.webp" width="46.2%" align="top" alt=""></p>
 
-<a href="https://portfolio-20-iota-eight.vercel.app"><img src="assets/portfolio.webp" width="100%" alt="Portfolio 2.0 home screen with a cloud of coloured particles"></a>
-
-<code>01 / identity + motion</code>
-
-### Portfolio 2.0
-My portfolio, with 3D particles and animated sections.<br>
-<sub>React · Three.js · GSAP · Framer Motion</sub><br>
-<a href="https://portfolio-20-iota-eight.vercel.app">Live ↗</a> &nbsp; <a href="https://github.com/honeysuthar/Portfolio-2.0">Source ↗</a>
-
-<br><br>
-
-<a href="https://bookify-honey-5ed8.vercel.app"><img src="assets/bookify.webp" align="right" width="48%" alt="Bookify welcome screen in warm tan with a script logo"></a>
-
-<code>02 / reading + discovery</code>
-
-### Bookify
-A reading app with discovery, a dashboard and achievements.<br>
-<sub>Next.js · TypeScript · Prisma · NextAuth</sub><br>
-<a href="https://bookify-honey-5ed8.vercel.app">Live ↗</a> &nbsp; <a href="https://github.com/honeysuthar/bookify">Source ↗</a>
-
-<br clear="both"><br>
-
-<a href="https://github.com/honeysuthar/Sunflowers"><img src="assets/sunflowers.webp" width="100%" alt="Glowing sunflowers in a dark field, drawn in the browser"></a>
-
-<code>03 / interactive art</code>
-
-### Sunflowers
-Click into the dark and a point-cloud field appears.<br>
-<sub>WebGL · JavaScript</sub><br>
-<a href="https://github.com/honeysuthar/Sunflowers">Source ↗</a>
-
-<br><br>
-
-<a href="https://github.com/honeysuthar/Sikka"><img src="assets/sikka.webp" align="left" width="34%" alt="Sikka welcome screen in lime green"></a>
-
-<code>04 / learning + money</code>
-
-### Sikka
-Financial literacy through daily games, budgets and a community.<br>
-<sub>Next.js · TypeScript · Zustand · Framer Motion</sub><br>
-<a href="https://github.com/honeysuthar/Sikka">Source ↗</a>
-
-<br clear="both"><br>
-
-<code>05 / computer vision</code>
-
-### Hand Seal FX
-Make an anime hand seal at your webcam and lightning or fire answers.<br>
-<sub>Python · OpenCV · MediaPipe · NumPy</sub><br>
-<a href="https://github.com/honeysuthar/jjk_fx_app">Source ↗</a>
+<p align="center">See it live: <a href="https://portfolio-20-iota-eight.vercel.app">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://bookify-honey-5ed8.vercel.app">Bookify ↗</a></p>
 
 <br>
 
